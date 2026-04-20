@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Payment">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#198792">
+        <ImageView
+            android:id="@+id/imgProductPayment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="15dp"
+            android:scaleType="center"
+            android:src="@mipmap/ic_launcher"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product Name"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:textSize="22dp"
+            android:id="@+id/txtProductName"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ksh 0"
+            android:textSize="20dp"
+            android:textColor="#E91E63"
+            android:textStyle="bold"
+            android:id="@+id/txtProductCost"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter phone 254xxxxxxxxx"
+            android:textColorHint="#000000"
+            android:textSize="20dp"
+            android:textColor="#000000"
+            android:id="@+id/phone"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PAY NOW"
+            android:textStyle="bold"
+            android:layout_marginRight="112dp"
+            android:layout_marginLeft="112dp"
+            android:backgroundTint="#000000"
+            android:id="@+id/pay"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

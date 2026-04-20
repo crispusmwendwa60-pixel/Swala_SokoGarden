@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SignIn">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#2B00BCD4">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daly Yoghurt Sign In"
+            android:textSize="35dp"
+            android:textAlignment="center"
+            android:padding="15dp"
+            android:textStyle="bold|italic"
+            android:background="#198792"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter username"
+            android:textColorHint="#000000"
+            android:textColor="#000000"
+            android:background="@drawable/shape1"
+            android:id="@+id/username"
+            android:inputType="text"
+            android:layout_margin="17dp"
+            android:layout_marginTop="20dp"
+            android:padding="10dp"
+            android:layout_marginBottom="20dp"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape1"
+            android:inputType="textPassword"
+            android:textColorHint="#000000"
+            android:textColor="#000000"
+            android:hint="Enter password"
+            android:padding="10dp"
+            android:id="@+id/password"
+            android:layout_margin="17dp"
+            android:layout_marginBottom="20dp"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/sign_in"
+            android:layout_width="303dp"
+            android:layout_height="59dp"
+            android:layout_marginLeft="55dp"
+            android:layout_marginRight="55dp"
+            android:backgroundTint="#00BCD4 "
+            android:padding="10dp"
+            android:text="Sign In"
+            android:textSize="21dp"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Don't have an account? Sign up here"
+            android:textSize="18dp"
+            android:textAlignment="center"
+            android:padding="10dp"
+            android:textStyle="bold"
+            android:textColor="#03A9F4"
+            android:id="@+id/account"/>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
